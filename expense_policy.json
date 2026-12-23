@@ -1,0 +1,17 @@
+{
+    "meal_limit": 30,
+    "client_meal_limit": 80,
+    "client_name_required": true,
+    "public_transport_approved": true,
+    "taxi_requires_business_purpose": true,
+    "accommodation_limit_per_night": 120,
+    "equipment_limit": 200,
+    "software_limit": 200,
+    "services_limit": 200,
+    "alcohol_allowed": false,
+    "personal_expenses_allowed": false,
+    "business_purpose_required": true,
+    "amount_must_match": true,
+    "duplicate_decision": "MANUAL_REVIEW",
+    "credit_note_decision": "MANUAL_REVIEW"
+}

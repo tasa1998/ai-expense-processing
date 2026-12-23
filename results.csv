@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The document contains alcohol, which is not reimbursable."
+2,software,480.00,MANUAL_REVIEW,Software expense exceeds 200.00 EUR. Reviewer should authorize the expense.
+3,accommodation,110.00,APPROVED,"Accommodation costs 110.00 EUR per night, within the 120.00 EUR limit."
+4,meal,60.00,APPROVED,Meal amount of 60.00 EUR is within the 80.00 EUR limit.
+5,services,150.00,APPROVED,Services expense is within the 200.00 EUR limit.
+6,meal,25.00,APPROVED,Meal amount of 25.00 EUR is within the 30.00 EUR limit.
+7,software,80.00,APPROVED,Software expense is within the 200.00 EUR limit.
+8,meal,18.00,APPROVED,Meal amount of 18.00 EUR is within the 30.00 EUR limit.
+9,meal,95.00,REJECTED,Meal amount of 95.00 EUR exceeds the 80.00 EUR limit.
+10,equipment,90.00,MANUAL_REVIEW,"The claim description states 'Headset for online meetings', but the receipt lists a wireless game controller and a video game (sports simulation). There is a significant inconsistency between the claimed item and the actual purchased items, making the business purpose uncertain. Reviewer should verify the identified issue."
+11,services,60.00,MANUAL_REVIEW,"The claim description 'misc' is extremely vague and does not provide a business purpose for the services purchased, making the business purpose unverified. Reviewer should verify the identified issue."
+12,equipment,200.00,APPROVED,Equipment expense is within the 200.00 EUR limit.
+13,transport,10.00,MANUAL_REVIEW,"Claimed amount is 30.00 EUR, but the document total is 10.00 EUR. Reviewer should verify the discrepancy."
+14,software,49.00,APPROVED,Software expense is within the 200.00 EUR limit.
+15,equipment,-20.00,MANUAL_REVIEW,Credit note detected. Reviewer should verify the refund.
+16,accommodation,115.00,APPROVED,"Accommodation costs 115.00 EUR per night, within the 120.00 EUR limit."
+17,accommodation,140.00,APPROVED,"Accommodation costs 110.00 EUR per night, within the 120.00 EUR limit."
+18,equipment,450.00,MANUAL_REVIEW,Equipment expense exceeds 200.00 EUR. Reviewer should authorize the expense.
+19,meal,24.80,APPROVED,Meal amount of 24.80 EUR is within the 80.00 EUR limit.
+20,transport,14.00,APPROVED,Taxi expense has a clear business purpose.
+21,services,40.00,APPROVED,Services expense is within the 200.00 EUR limit.
+22,accommodation,300.00,REJECTED,"Accommodation costs 150.00 EUR per night, exceeding the 120.00 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,Duplicate document detected. Reviewer should check previous submissions.
+24,transport,9.00,APPROVED,Public transport with a clear business purpose.
+25,services,40.00,MANUAL_REVIEW,Duplicate document detected. Reviewer should check previous submissions.
+26,services,150.00,APPROVED,Services expense is within the 200.00 EUR limit.
+27,services,100.00,APPROVED,Services expense is within the 200.00 EUR limit.
+28,meal,40.00,REJECTED,Meal amount of 40.00 EUR exceeds the 30.00 EUR limit.
+29,other,45.00,MANUAL_REVIEW,"The receipt lists generic items (""Item 1"" and ""Item 2"") and the claim description ""Expenses"" is extremely vague, making it impossible to determine the nature of the expense and its business purpose. Reviewer should verify the identified issue."
+30,equipment,530.00,MANUAL_REVIEW,Equipment expense exceeds 200.00 EUR. Reviewer should authorize the expense.
+31,services,35.00,APPROVED,Services expense is within the 200.00 EUR limit.
+32,transport,12.00,APPROVED,Public transport with a clear business purpose.
+33,transport,12.00,APPROVED,Taxi expense has a clear business purpose.
+34,equipment,150.00,APPROVED,Equipment expense is within the 200.00 EUR limit.
+35,software,-12.00,MANUAL_REVIEW,Credit note detected. Reviewer should verify the refund.
+36,services,120.00,APPROVED,Services expense is within the 200.00 EUR limit.
+37,transport,59.90,APPROVED,Public transport with a clear business purpose.
+38,software,12.00,APPROVED,Software expense is within the 200.00 EUR limit.
+39,transport,30.00,APPROVED,Public transport with a clear business purpose.
+40,meal,6.00,APPROVED,Meal amount of 6.00 EUR is within the 30.00 EUR limit.
